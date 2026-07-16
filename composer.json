@@ -1,5 +1,5 @@
 {
-    "name": "mohamedmohamedhekal/payloadmask",
+    "name": "mohamedhekal/payloadmask",
     "description": "Recursive redaction of secrets and PII for Laravel logs, audits, and webhook payloads",
     "type": "library",
     "license": "MIT",
@@ -67,9 +67,9 @@
     },
     "minimum-stability": "stable",
     "prefer-stable": true,
-    "homepage": "https://github.com/mohamedmohamedhekal/payloadmask",
+    "homepage": "https://github.com/mohamedhekal/payloadmask",
     "support": {
-        "issues": "https://github.com/mohamedmohamedhekal/payloadmask/issues",
-        "source": "https://github.com/mohamedmohamedhekal/payloadmask"
+        "issues": "https://github.com/mohamedhekal/payloadmask/issues",
+        "source": "https://github.com/mohamedhekal/payloadmask"
     }
 }

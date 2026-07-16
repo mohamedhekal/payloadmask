@@ -3,8 +3,25 @@
     "description": "Recursive redaction of secrets and PII for Laravel logs, audits, and webhook payloads",
     "type": "library",
     "license": "MIT",
-    "keywords": ["laravel", "redaction", "pii", "logging", "security", "gdpr", "pci"],
-    "authors": [{"name": "Mohamed Hekal"}],
+    "keywords": [
+        "laravel",
+        "redaction",
+        "pii",
+        "logging",
+        "security",
+        "gdpr",
+        "pci",
+        "php",
+        "laravel-package",
+        "secrets",
+        "masking",
+        "privacy"
+    ],
+    "authors": [
+        {
+            "name": "Mohamed Hekal"
+        }
+    ],
     "require": {
         "php": "^8.2",
         "illuminate/support": "^11.0|^12.0"
@@ -18,14 +35,20 @@
         "monolog/monolog": "^3.0"
     },
     "autoload": {
-        "psr-4": {"Hekal\\PayloadMask\\": "src/"}
+        "psr-4": {
+            "Hekal\\PayloadMask\\": "src/"
+        }
     },
     "autoload-dev": {
-        "psr-4": {"Hekal\\PayloadMask\\Tests\\": "tests/"}
+        "psr-4": {
+            "Hekal\\PayloadMask\\Tests\\": "tests/"
+        }
     },
     "extra": {
         "laravel": {
-            "providers": ["Hekal\\PayloadMask\\PayloadMaskServiceProvider"],
+            "providers": [
+                "Hekal\\PayloadMask\\PayloadMaskServiceProvider"
+            ],
             "aliases": {
                 "PayloadMask": "Hekal\\PayloadMask\\Facades\\PayloadMask"
             }
@@ -38,8 +61,15 @@
     },
     "config": {
         "sort-packages": true,
-        "allow-plugins": {"pestphp/pest-plugin": true}
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
     },
     "minimum-stability": "stable",
-    "prefer-stable": true
+    "prefer-stable": true,
+    "homepage": "https://github.com/mohamedhekal/payloadmask",
+    "support": {
+        "issues": "https://github.com/mohamedhekal/payloadmask/issues",
+        "source": "https://github.com/mohamedhekal/payloadmask"
+    }
 }
